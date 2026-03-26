@@ -1,0 +1,1 @@
+./qemu-system-aarch64.exe   -machine virt   -cpu cortex-a72   -m 4096   -smp 4   -bios edk2-aarch64-code.fd   -drive file=ubuntu.qcow2,if=virtio,format=qcow2   -netdev user,id=net0   -device virtio-net-pci,netdev=net0
